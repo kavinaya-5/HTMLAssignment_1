@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Ques1 part-2</title>
+    <style>
+        body {
+            margin: 0px;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+        }
+        #header-container {
+            display: flex;
+            justify-content: center;
+            background-color: palevioletred;
+            margin-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        
+        /* ✅ New middle layout with leftnav + content */
+        .middle-container {
+            display: flex;
+            flex-direction: row;
+            flex: 1; /* make it grow */
+        }
+        #leftnav-container {
+            width: 20%; /* adjust width as needed */
+            background-color: lightblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin-right:10px;
+            margin-bottom: 10px;
+        }
+        #right-container
+        {
+            width: 20%; /* adjust width as needed */
+            background-color: lightblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin-left:10px;
+            margin-bottom: 10px;
+        }
+         #topnav-container
+            {
+                display: flex;
+                flex-direction: row;
+                justify-content: center;
+                background-color: rgb(124, 112, 216);
+                background-size: cover;
+                margin-bottom: 10px;
+            }
+        #content-container {
+            flex: 1; /* take remaining space */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: yellowgreen;
+            height: 80vh;
+            margin-bottom: 10px;
+        }
+        #footer-container {
+            display: flex;
+            justify-content: center;
+            background-color: lawngreen;
+            padding: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            border-radius: 8px;
+            border: 1px solid black;
+        }
+        a {
+            text-decoration: none;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="container">
+        <div id="header-container">
+            <h2>Header</h2>
+        </div>
+        <div id="topnav-container">
+            <h2>Topnav</h2>
+        </div>
+        
+
+        <!-- ✅ New middle container -->
+        <div class="middle-container">
+            <div id="leftnav-container">
+                <h3>Leftnav</h3>
+            </div>
+            <div id="content-container">
+                <h2>Content</h2>
+                <button><a href="Ques2.html">Next</a></button>
+            </div>
+            <div id="right-container">
+                <h3>RightNav</h3>
+            </div>
+        </div>
+
+        <div id="footer-container">
+            <h2>Footer</h2>
+        </div>
+    </div>
+</body>
+</html>
